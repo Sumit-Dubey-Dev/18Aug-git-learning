@@ -1,10 +1,1 @@
-﻿# Learning Git & DevOps
-trigger:
-- main   # या master branch
 
-pool:
-  name: Ecommerce-Pool   # तुम्हारा self-hosted agent pool
-
-steps:
-- script: echo "Hello World from Sumit Agent!"
-  displayName: 'Test Agent Connectivity'
